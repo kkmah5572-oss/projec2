@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+.head{
+    background-color: black;
+    color: white;
+    display: flex;
+    justify-content: space-around;
+    position: sticky;
+    top: 0;
+    padding: 15px;
+}
+
+.title{
+   width: 20px;
+    text-align: center;
+    margin-top: auto;
+}
+.section{
+    margin-top: 12px
+}
+.section ul{
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap:40px
+}
+.section a{
+    color: white;
+    text-decoration: none;      
+    font-size: 1.1rem;
+    padding: 8px 12px;
+    border-radius: 4px; 
+}
+#section1{
+   background-image:url(/projec2/project2/Asia.png) ;
+   height: 100vh;
+}
+.content-section {
+   height: 100vh;
+   display: flex;
+   flex-direction: column;
+   align-items: center;      
+   justify-content: center;  
+    background-repeat: no-repeat;
+     background-size: cover  ;
+    background-position: center ;
+}
+.content-section h1{
+   text-align: center;
+   margin: 0;
+   font-size: 100px;
+}
+#section2{
+    background-image:url(/projec2/project2/Europe.png) ;
+    
+}
+#section3{
+    background-image: url(/projec2/project2/AfricaSerengeti\,\ Tanzania.jpg);
+  
+}
+#section4{
+    background-image: url(/projec2/project2/America.png);
+  
+}
+#section5{
+    background-image:url(/projec2/project2/Oceania.png);
+  
+} 
+button{
+    border-radius: 16px;
+    background-color: black;
+    color: white;
+    padding:12px;
+    width: 300px;
+    height: 150px;
+    font-size: 100px;
+}
+</style>
+<body>
+ <div class="head">
+     <div class="title">
+        <h1>Travelar</h1>
+     </div>
+     
+     <div class="section">
+     <ul>
+        <li><a href="#section1">Asia</a></li>
+        <li><a href="#section2">Europe</a></li>
+        <li><a href="#section3">Africa</a></li>
+        <li><a href="#section4">America</a></li>
+        <li><a href="#section5">Oceania</a></li>
+     </ul>
+   </div>
+</div>
+
+ <section id="section1" class="content-section">
+   <strong><h1>Welcome to Asia</h1></strong>
+   <div> <a href="/projec2/project2/asia.html"><button>Start</button></a></div>
+
+ </section>
+
+<section id="section2" class="content-section">
+  <strong><h1>Welcome to Europe</h1></strong>
+  <br>
+  <a href="/projec2/project2/Europe.html"><button>Start</button></a>
+</section>
+
+<section id="section3" class="content-section">
+  <strong><h1>Welcome to Africa</h1></strong>
+  <br>
+  <a href="/projec2/project2/Africa.html"><button>Start</button></a>
+</section>
+<section id="section4" class="content-section">
+  <strong><h1>Welcome to America</h1></strong>
+  <br>
+  <a href="/projec2/project2/America.html"><button>Start</button></a>
+</section>
+
+<section id="section5" class="content-section">
+  <strong><h1>Welcome to Oceania</h1></strong>
+  <br>
+  <a href="/projec2/project2/Ocenia.html"><button>Start</button></a>
+</section>
+
+
+</body>
+</html>
